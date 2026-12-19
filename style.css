@@ -418,6 +418,8 @@ img{ max-width:100%; display:block; }
   letter-spacing:.05em;
 }
 .price-card-value{ margin:0; font-size:.92rem; color: var(--c-text-soft); }
+.price-card-value .nb{ display:inline-block; }
+.price-card-message{ margin:10px 0; font-family: var(--font-serif-jp); color: var(--c-gold-deep); }
 .price-card-col-price{
   padding: 16px 0;
   border-top: 1px dashed var(--c-line);
