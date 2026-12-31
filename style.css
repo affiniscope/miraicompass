@@ -207,7 +207,7 @@ img{ max-width:100%; display:block; }
 
 .hero-title{
   font-family: var(--font-serif-jp);
-  font-size: clamp(1.8rem, 7vw, 2.6rem);
+  font-size: clamp(1.3rem, 7vw, 2.6rem);
   line-height: 1.5;
   margin: 8px 0 4px;
   color: var(--c-text);
@@ -418,7 +418,10 @@ img{ max-width:100%; display:block; }
   letter-spacing:.05em;
 }
 .price-card-value{ margin:0; font-size:.92rem; color: var(--c-text-soft); }
-.price-card-value .nb{ display:inline-block; }
+.nb{ display:inline-block; }
+p, li, summary, h1, h2, h3{ text-wrap:pretty; }
+.price-card-value-next{ margin-top:10px; }
+.reason-text{ margin:0; font-size:.92rem; }
 .price-card-message{ margin:10px 0; font-family: var(--font-serif-jp); color: var(--c-gold-deep); }
 .price-card-col-price{
   padding: 16px 0;
