@@ -572,6 +572,12 @@ p, li, summary, h1, h2, h3{ text-wrap:pretty; }
   margin-top:6px;
 }
 
+.compare-highlight .nb{ display:inline-block; font-size:inherit; color:inherit; font-weight:inherit; margin:0; }
+@media (max-width: 639px){
+  .compare-table{ min-width:0; table-layout:fixed; }
+  .compare-table th, .compare-table td{ padding:14px 8px; }
+}
+
 /* ---------- Profile ---------- */
 .profile-head{ text-align:center; }
 .profile-avatar{
